@@ -1,0 +1,24 @@
+{
+  "title": "BÀI 2 – NGÔN NGỮ MÔ HÌNH HÓA\"",
+  "created_at": "2025-10-26T05:45:20Z",
+  "url": "bai-2-ngon-ngu-mo-hinh-hoa",
+  "editing_roles": "teachers",
+  "page_id": 312,
+  "last_edited_by": {
+    "id": 1,
+    "anonymous_id": "1",
+    "display_name": "admin@gmail.com",
+    "avatar_image_url": "http://localhost:3000/images/messages/avatar-50.png",
+    "html_url": "http://localhost:3000/courses/4/users/1",
+    "pronouns": null
+  },
+  "published": true,
+  "hide_from_students": false,
+  "front_page": false,
+  "html_url": "http://localhost:3000/courses/4/pages/bai-2-ngon-ngu-mo-hinh-hoa",
+  "todo_date": null,
+  "publish_at": null,
+  "updated_at": "2025-11-18T16:07:45Z",
+  "locked_for_user": false,
+  "body": "<h1>🧩 BÀI 2 – NGÔN NGỮ MÔ HÌNH HÓA</h1><h2>🎯 Mục tiêu học tập</h2><ul><li>Hiểu được vai trò của mô hình hóa trong phân tích và thiết kế hệ thống.</li><li>Nắm rõ khái niệm UML (Unified Modeling Language) và mục đích sử dụng của nó.</li><li>Nhận biết được mối quan hệ giữa UML và các giai đoạn phát triển phần mềm.</li><li>Hiểu được tầm quan trọng của biểu đồ trong việc mô tả cấu trúc và hành vi hệ thống.</li></ul><hr><h2>1. KHÁI NIỆM MÔ HÌNH HÓA</h2><p>Mô hình hóa (Modeling) là quá trình xây dựng các biểu diễn trừu tượng của hệ thống thực tế. Thay vì mô tả chi tiết mọi thành phần, mô hình tập trung thể hiện các yếu tố cốt lõi giúp dễ hiểu, phân tích và phát triển phần mềm một cách hệ thống. Trong kỹ nghệ phần mềm, mô hình hóa là công cụ giao tiếp giữa nhà phân tích, nhà phát triển và khách hàng.</p><p>Một mô hình tốt cần thể hiện: cấu trúc dữ liệu, hành vi của hệ thống, các mối quan hệ và quy tắc nghiệp vụ.</p><hr><h2>2. GIỚI THIỆU UML (UNIFIED MODELING LANGUAGE)</h2><p>UML là ngôn ngữ mô hình hóa thống nhất được chuẩn hóa bởi Object Management Group (OMG). UML không phải là ngôn ngữ lập trình mà là một ngôn ngữ trực quan giúp mô tả, đặc tả, xây dựng và tài liệu hóa các hệ thống phần mềm hướng đối tượng.</p><ul><li><b>Mục tiêu của UML:</b> Chuẩn hóa cách mô tả các hệ thống phần mềm.</li><li><b>Đặc điểm:</b> Trực quan, dễ hiểu, có khả năng mở rộng, hỗ trợ đa khía cạnh (cấu trúc và hành vi).</li><li><b>Đối tượng áp dụng:</b> Các dự án phát triển phần mềm, mô hình hóa quy trình nghiệp vụ, thiết kế hệ thống kỹ thuật phức tạp.</li></ul><hr><h2>3. UML TRONG PHÂN TÍCH THIẾT KẾ HỆ THỐNG</h2><p>Trong giai đoạn phân tích, UML giúp mô tả yêu cầu và hành vi của hệ thống thông qua biểu đồ Use Case, Activity, Sequence,... Trong giai đoạn thiết kế, UML giúp định nghĩa cấu trúc lớp, mối quan hệ giữa các thành phần, các cơ chế trao đổi thông điệp giữa đối tượng.</p><h3>3.1 Giai đoạn phân tích</h3><ul><li>Sử dụng các biểu đồ Use Case để xác định yêu cầu nghiệp vụ và tác nhân.</li><li>Sử dụng biểu đồ hoạt động (Activity Diagram) để mô tả luồng công việc.</li><li>Sử dụng biểu đồ tuần tự (Sequence Diagram) để thể hiện luồng thông điệp giữa các đối tượng.</li></ul><h3>3.2 Giai đoạn thiết kế</h3><ul><li>Dùng biểu đồ lớp (Class Diagram) để mô tả các thành phần và mối quan hệ trong hệ thống.</li><li>Dùng biểu đồ thành phần (Component Diagram) để mô tả kiến trúc triển khai phần mềm.</li><li>Dùng biểu đồ trạng thái (State Machine) để mô tả hành vi thay đổi của đối tượng.</li></ul><hr><h2>4. UML VÀ CÁC GIAI ĐOẠN PHÁT TRIỂN HỆ THỐNG</h2><p>UML hỗ trợ mô hình hóa trong toàn bộ vòng đời phát triển phần mềm:</p><ol><li><b>Phân tích yêu cầu:</b> Sử dụng biểu đồ Use Case và Activity để xác định chức năng cần thiết.</li><li><b>Thiết kế logic:</b> Dùng biểu đồ lớp và tương tác để xác định cấu trúc logic của hệ thống.</li><li><b>Thiết kế vật lý:</b> Dùng biểu đồ thành phần và triển khai để mô tả môi trường thực thi.</li><li><b>Kiểm thử và bảo trì:</b> UML giúp xác minh tính đúng đắn giữa mô hình và thực tế triển khai.</li></ol><hr><h2>5. ƯU ĐIỂM CỦA UML</h2><ul><li>Giúp chuẩn hóa ngôn ngữ mô tả giữa các nhóm phát triển phần mềm.</li><li>Tăng khả năng tái sử dụng mô hình.</li><li>Hỗ trợ nhiều góc nhìn: nghiệp vụ, cấu trúc, hành vi và triển khai.</li><li>Giúp giảm sai sót khi chuyển đổi từ yêu cầu sang thiết kế.</li><li>Tương thích với nhiều phương pháp phát triển như Agile, RUP, Waterfall.</li></ul><hr><h2>6. CÁC CÔNG CỤ HỖ TRỢ UML</h2><p>Một số công cụ phổ biến giúp tạo và quản lý mô hình UML:</p><ul><li><b>StarUML</b> – Công cụ mạnh mẽ cho cả Windows và macOS.</li><li><b>Visual Paradigm</b> – Hỗ trợ đồng bộ mô hình UML với mã nguồn.</li><li><b>Enterprise Architect</b> – Dành cho doanh nghiệp lớn, tích hợp nhiều chuẩn mô hình.</li><li><b>Draw.io / Lucidchart</b> – Giải pháp trực tuyến miễn phí, dễ dùng cho sinh viên.</li></ul><hr><h2>✅ TỔNG KẾT</h2><ul><li>UML là ngôn ngữ mô hình hóa mạnh mẽ, giúp mô tả toàn diện hệ thống phần mềm hướng đối tượng.</li><li>Việc hiểu rõ UML giúp giao tiếp giữa nhà phát triển, nhà phân tích và khách hàng hiệu quả hơn.</li><li>Biết cách chọn loại biểu đồ phù hợp giúp quá trình phân tích và thiết kế hệ thống trở nên tối ưu và chính xác.</li></ul>"
+}

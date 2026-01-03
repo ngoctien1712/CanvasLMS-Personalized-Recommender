@@ -1,0 +1,72 @@
+[
+  {
+    "id": 534,
+    "title": "Quiz - TỔNG QUAN VỀ TRÍ TUỆ NHÂN TẠO",
+    "position": 2,
+    "indent": 0,
+    "quiz_lti": false,
+    "type": "Quiz",
+    "module_id": 67,
+    "html_url": "http://localhost:3000/courses/4/modules/items/534",
+    "content_id": 265,
+    "url": "http://localhost:3000/api/v1/courses/4/quizzes/265",
+    "published": true,
+    "unpublishable": false
+  },
+  {
+    "id": 536,
+    "title": "Quiz - TÔ MÀU ĐỒ THỊ",
+    "position": 4,
+    "indent": 0,
+    "quiz_lti": false,
+    "type": "Quiz",
+    "module_id": 67,
+    "html_url": "http://localhost:3000/courses/4/modules/items/536",
+    "content_id": 266,
+    "url": "http://localhost:3000/api/v1/courses/4/quizzes/266",
+    "published": true,
+    "unpublishable": false
+  },
+  {
+    "id": 538,
+    "title": "Quiz - CÁC PHƯƠNG PHÁP TÌM KIẾM LỜI GIẢI",
+    "position": 6,
+    "indent": 0,
+    "quiz_lti": false,
+    "type": "Quiz",
+    "module_id": 67,
+    "html_url": "http://localhost:3000/courses/4/modules/items/538",
+    "content_id": 267,
+    "url": "http://localhost:3000/api/v1/courses/4/quizzes/267",
+    "published": true,
+    "unpublishable": false
+  },
+  {
+    "id": 540,
+    "title": "Quiz - BIỂU DIỄN VÀ XỬ LÝ TRI THỨC",
+    "position": 8,
+    "indent": 0,
+    "quiz_lti": false,
+    "type": "Quiz",
+    "module_id": 67,
+    "html_url": "http://localhost:3000/courses/4/modules/items/540",
+    "content_id": 268,
+    "url": "http://localhost:3000/api/v1/courses/4/quizzes/268",
+    "published": true,
+    "unpublishable": false
+  },
+  {
+    "id": 542,
+    "title": "Quiz - HỌC MÁY (MACHINE LEARNING)",
+    "position": 10,
+    "indent": 0,
+    "quiz_lti": false,
+    "type": "Quiz",
+    "module_id": 67,
+    "html_url": "http://localhost:3000/courses/4/modules/items/542",
+    "content_id": 269,
+    "url": "http://localhost:3000/api/v1/courses/4/quizzes/269",
+    "published": true,
+    "unpublishable": false
+  }
+]
